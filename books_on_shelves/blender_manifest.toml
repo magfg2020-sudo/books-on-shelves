@@ -1,0 +1,11 @@
+schema_version = "1.0.0"
+id = "books_on_shelves"
+version = "1.0.0"
+name = "Books on Shelves"
+tagline = "Click a shelf and it fills with books"
+maintainer = "Silhouette People"
+type = "add-on"
+website = "https://github.com/magfg2020-sudo/books-on-shelves"
+tags = ["Add Mesh", "Modeling", "Object"]
+blender_version_min = "4.2.0"
+license = ["SPDX:GPL-3.0-or-later"]

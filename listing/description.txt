@@ -1,0 +1,37 @@
+Click a shelf and it fills with books. The add-on brings its own books, so you need no models, no collections and no setup.
+
+**It finds the shelves.** Select a bookcase and press one button. Every board is filled, around dividers, back panels, vases and whatever else stands there.
+
+**Or do it by hand.** Click a single compartment, or press and drag along a table for a row of any length.
+
+### What's included
+
+- Five styles: mixed, old library, paperbacks, calm colours, sets
+- Leaning books, piles, gaps, tidy or untidy rows
+- Book size, thickness and fullness: change them at any time
+- *Other Books* for a new mix on all selected shelves
+- *Same for All Selected* for a whole library
+- *Make Plain Mesh* when you want to model on by hand
+
+Covers, titles and gold lines are procedural materials without image files. Put your own materials in the slots and they stay when you change settings. About 25 faces per book, so whole libraries stay light.
+
+### How to use it
+
+1. Open the sidebar in the 3D Viewport (N) and choose the *Books* tab.
+2. Select the bookcase and press *Fill Selected Shelves*.
+3. Change the settings, or press *Other Books*.
+
+### Good to know
+
+- The titles are made of small dots. They look like writing from a normal distance, but nobody can read them. They are not for close-ups.
+- The shelf must be a mesh with flat, level boards, up to 80 cm deep. Round and sloping shelves are not found.
+- If you change the shape of the shelf, delete the books and fill it again.
+- Sizes assume that your scene is in real units: 1 Blender unit is 1 m at the default unit scale.
+
+The figure in the picture is from Scale People, a free add-on too, and is not included. The bookcases are not included either.
+
+Free for personal and commercial work.
+
+Guide, source and help: https://github.com/magfg2020-sudo/books-on-shelves
+
+The code was written with the help of AI and tested in Blender 4.2 LTS and 5.2 LTS. No internet connection is used.
