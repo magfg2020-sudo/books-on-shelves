@@ -47,6 +47,8 @@ From top to bottom: Mixed, Old library, Paperbacks, Calm colours, Sets.
 
 The figure in the picture is from [Scale People](https://github.com/magfg2020-sudo/scale-people), a free add-on too, like [Doors and Windows](https://github.com/magfg2020-sudo/doors-windows), [Roofs](https://github.com/magfg2020-sudo/roofs), [String Lights and Garlands](https://github.com/magfg2020-sudo/string-lights) and [Railings and Fences](https://github.com/magfg2020-sudo/railings-fences).
 
+Want to build it with Geometry Nodes? [Fill a bookshelf with books](https://magfg2020-sudo.github.io/people-silhouettes/books-on-a-shelf.html), with a free .blend file.
+
 ## Tests
 
 `bash test/run.sh` builds the zip and runs all tests in two Blender versions, with real mouse clicks. `test/plan.py` checks 3,000 random rows: no book in another one, none outside the shelf. The paths to Blender are at the top of `run.sh`.
