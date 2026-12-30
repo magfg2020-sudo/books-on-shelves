@@ -45,7 +45,7 @@ From top to bottom: Mixed, Old library, Paperbacks, Calm colours, Sets.
 - The books move with the shelf. If you change the shape of the shelf, delete the books and fill it again.
 - Sizes assume real units: 1 Blender unit is 1 m at the default unit scale. For other scales change *Book size*.
 
-The figure in the picture is from [Scale People](https://github.com/magfg2020-sudo/scale-people), a free add-on too, like [Doors and Windows](https://github.com/magfg2020-sudo/doors-windows), [Roofs](https://github.com/magfg2020-sudo/roofs), [String Lights and Garlands](https://github.com/magfg2020-sudo/string-lights) and [Railings and Fences](https://github.com/magfg2020-sudo/railings-fences).
+The figure in the picture is from [Scale People](https://github.com/magfg2020-sudo/scale-people), a free add-on too, like [Doors and Windows](https://github.com/magfg2020-sudo/doors-windows), [Roofs](https://github.com/magfg2020-sudo/roofs), [String Lights and Garlands](https://github.com/magfg2020-sudo/string-lights) and [Railings and Fences](https://github.com/magfg2020-sudo/railings-fences). New: [Paths and Paving](https://github.com/magfg2020-sudo/paths-paving) lays cobbles, bricks and slabs.
 
 Want to build it with Geometry Nodes? [Fill a bookshelf with books](https://magfg2020-sudo.github.io/people-silhouettes/books-on-a-shelf.html), with a free .blend file.
 
